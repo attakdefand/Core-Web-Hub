@@ -159,6 +159,7 @@ cargo test
 - [API Reference](docs/12-reference-endpoints.md)
 - [Feature Flags](docs/11-feature-flag-matrix.md)
 - [Crate Stack](docs/15-crate-stack.md)
+- [Framework Comparison](docs/framework-comparison.md) - How Core Web compares to Axum, Rocket, and other frameworks
 
 ## 🛠️ CLI Tool
 
