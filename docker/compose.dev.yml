@@ -1,0 +1,20 @@
+version: "3.8"
+services:
+  mysql:
+    image: mysql:8
+    environment: [ MYSQL_ROOT_PASSWORD=pass, MYSQL_DATABASE=appdb, MYSQL_USER=user, MYSQL_PASSWORD=pass ]
+    ports: ["3306:3306"]
+  redis:
+    image: redis:7
+    ports: ["6379:6379"]
+  mongo:
+    image: mongo:7
+    ports: ["27017:27017"]
+  clickhouse:
+    image: clickhouse/clickhouse-server:24
+    ports: ["8123:8123","9000:9000"]
+  otel:
+    image: otel/opentelemetry-collector:0.104.0
+    command: ["--config=/etc/otel-config.yaml"]
+    volumes: ["./otel-config.yaml:/etc/otel-config.yaml:ro"]
+    ports: ["4317:4317","4318:4318"]

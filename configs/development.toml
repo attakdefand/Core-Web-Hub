@@ -1,0 +1,6 @@
+[server] bind = "0.0.0.0:8080"; protocols = ["http1","http2"]
+[db] mysql = { url = "mysql://user:pass@localhost:3306/appdb" }
+[redis] url = "redis://localhost:6379"
+[mongo] url = "mongodb://user:pass@localhost:27017/appdb"
+[clickhouse] url = "http://localhost:8123"
+[otel] endpoint = "http://localhost:4317"

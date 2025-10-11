@@ -1,0 +1,9 @@
+[package]
+name = "wasm-plugin-example"
+version = "0.1.0"
+edition.workspace = true
+
+[dependencies]
+wasm-plugins-host = { path = "../../crates/wasm-plugins-host" }
+anyhow = { workspace = true }
+tokio = { workspace = true, features = ["full"] }

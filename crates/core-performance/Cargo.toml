@@ -1,0 +1,27 @@
+[package]
+name = "core-performance"
+version = "0.1.0"
+edition.workspace = true
+
+[dependencies]
+tokio = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+pprof = { workspace = true, optional = true }  # Use workspace pprof
+criterion = { workspace = true, optional = true }  # Use workspace criterion
+core-rest = { path = "../core-rest" }
+core-data = { path = "../core-data" }
+core-resilience = { path = "../core-resilience" }
+axum = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+fastrand = "2.0"
+
+[[bench]]
+name = "web_benchmarks"
+harness = false
+
+[features]
+default = []
+profiling = ["pprof"]
+benchmarking = ["criterion"]

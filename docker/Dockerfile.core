@@ -1,0 +1,8 @@
+FROM rust:1 as build
+WORKDIR /w
+COPY . .
+RUN cargo build --release -p apps/core-web
+FROM gcr.io/distroless/cc
+COPY --from=build /w/target/release/core-web /core-web
+EXPOSE 8080
+ENTRYPOINT ["/core-web"]

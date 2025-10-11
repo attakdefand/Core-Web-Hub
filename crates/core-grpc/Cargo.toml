@@ -1,0 +1,10 @@
+[package]
+name = "core-grpc"
+version = "0.1.0"
+edition.workspace = true
+
+[dependencies]
+tonic = "0.8"
+
+[build-dependencies]
+tonic-build = "0.8"

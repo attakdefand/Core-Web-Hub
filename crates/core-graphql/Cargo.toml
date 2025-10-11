@@ -1,0 +1,9 @@
+[package]
+name = "core-graphql"
+version = "0.1.0"
+edition.workspace = true
+
+[dependencies]
+async-graphql = "5.0"
+core-data = { path = "../core-data" }
+serde = { workspace = true }

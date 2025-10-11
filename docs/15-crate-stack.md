@@ -1,0 +1,1 @@
+Web: axum/tower/hyper; Auth: jsonwebtoken/oauth2/casbin; DB: sqlx, redis, mongodb, clickhouse; APIs: utoipa, async-graphql, tonic; Obs: tracing/otel/metrics; WASM: yew/wasmtime; Tests: testcontainers/proptest/insta.

@@ -1,0 +1,19 @@
+[package]
+name = "core-config"
+version = "0.1.0"
+edition.workspace = true
+
+[dependencies]
+config = { workspace = true }
+serde = { workspace = true }
+sqlx = { workspace = true, optional = true }
+redis = { workspace = true, optional = true }
+mongodb = { workspace = true, optional = true }
+clickhouse = { workspace = true, optional = true }
+
+[features]
+default = ["mysql", "redis", "mongo", "clickhouse"]
+mysql = ["sqlx"]
+redis = ["dep:redis"]
+mongo = ["dep:mongodb"]
+clickhouse = ["dep:clickhouse"]
