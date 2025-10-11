@@ -16,7 +16,7 @@ sqlx = { workspace = true }
 redis = { workspace = true }
 mongodb = { workspace = true }
 clickhouse = { workspace = true }
-jsonwebtoken = "9.3"
+jsonwebtoken = "10.0"
 chrono = { workspace = true }
 uuid = { workspace = true }
 core-data = { path = "../../crates/core-data" }
