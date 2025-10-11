@@ -40,6 +40,18 @@ Core Web implements several security measures:
 - Secure coding practices following Rust community guidelines
 - Regular penetration testing
 
+## Known Vulnerabilities
+
+We are aware of the following security vulnerabilities in our dependencies:
+
+### RSA Timing Attack (RUSTSEC-2023-0071)
+- **Severity**: Medium (5.9)
+- **Description**: Marvin Attack - potential key recovery through timing sidechannels in the rsa crate
+- **Status**: No fixed upgrade available
+- **Mitigation**: We are monitoring the rsa crate for updates and will upgrade as soon as a fixed version is available. In the meantime, we recommend using strong key lengths and limiting exposure of RSA operations to trusted environments.
+
+We actively monitor security advisories and work to address vulnerabilities as quickly as possible.
+
 ## Security Best Practices
 
 When using Core Web in your projects, we recommend:
