@@ -82,6 +82,40 @@ When contributing code, please consider:
 - Following secure coding practices
 - Updating dependencies responsibly
 
+## Code Review Process
+
+All submissions, including submissions by project members, require review. We use GitHub pull requests for this purpose. Consult [GitHub Help](https://help.github.com/articles/about-pull-requests/) for more information on using pull requests.
+
+Our repository uses branch protection rules to ensure code quality:
+
+- All changes must be made through pull requests
+- Main branch requires status checks to pass before merging
+- Main branch requires at least one approved review
+- Main branch is protected from force pushes
+- Linear history is required
+
+## Branch Protection
+
+The main branch is protected with the following rules:
+
+1. **Required Status Checks**
+   - CI workflow must pass
+   - CodeQL analysis must pass
+   - Security audit must pass
+   - Formatting checks must pass
+   - Cross-platform tests must pass
+
+2. **Required Pull Request Reviews**
+   - At least one approved review is required
+   - Stale approvals are dismissed when new commits are pushed
+   - Code owners are automatically requested for review
+
+3. **Additional Protection**
+   - Branch must be up to date before merging
+   - Linear history is required
+   - Force pushes are denied
+   - Deletion is denied
+
 ## Questions?
 
 If you have any questions about contributing, feel free to open an issue or contact the maintainers.

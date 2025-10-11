@@ -1,0 +1,39 @@
+# Code Owners
+
+# Default owners
+* @your-github-username
+
+# Core application
+/apps/core-web/ @your-github-username
+
+# Individual crates
+/crates/core-analytics/ @your-github-username
+/crates/core-cache/ @your-github-username
+/crates/core-cli/ @your-github-username
+/crates/core-codegen/ @your-github-username
+/crates/core-config/ @your-github-username
+/crates/core-data/ @your-github-username
+/crates/core-feature-flags/ @your-github-username
+/crates/core-graphql/ @your-github-username
+/crates/core-grpc/ @your-github-username
+/crates/core-ml/ @your-github-username
+/crates/core-observability/ @your-github-username
+/crates/core-performance/ @your-github-username
+/crates/core-resilience/ @your-github-username
+/crates/core-rest/ @your-github-username
+/crates/core-sdk-gen/ @your-github-username
+/crates/core-security/ @your-github-username
+/crates/core-tenancy/ @your-github-username
+/crates/wasm-plugins-host/ @your-github-username
+
+# Documentation
+/docs/ @your-github-username
+/*.md @your-github-username
+
+# Configuration
+/configs/ @your-github-username
+/scripts/ @your-github-username
+
+# CI/CD
+/.github/workflows/ @your-github-username
+/.github/dependabot.yml @your-github-username

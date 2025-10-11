@@ -213,6 +213,29 @@ Application logs are output to the console by default. For more detailed logging
 RUST_LOG=debug cargo run
 ```
 
+## 🤝 Contributing
+
+We welcome contributions! Please see our [Contributing Guide](CONTRIBUTING.md) for details on how to get started.
+
+1. Fork the repository
+2. Create your feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add some amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a pull request
+
+Please note that our main branch is protected with required status checks and code reviews. All pull requests must pass our CI pipeline and receive approval before merging.
+
+## 🛡️ Repository Security
+
+This repository implements several security measures:
+
+- **Branch Protection**: Main branch requires status checks and code reviews
+- **Automated Security Scanning**: CodeQL and dependency scanning
+- **Security Audits**: Regular vulnerability scanning
+- **Secure Development Practices**: Following Rust security guidelines
+
+For detailed information about our security practices, see [SECURITY.md](SECURITY.md).
+
 ## Additional Resources
 
 - [API Documentation](docs/)

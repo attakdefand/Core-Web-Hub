@@ -184,6 +184,7 @@ Core Web takes security seriously. We implement several measures to ensure the s
 - **Dependency Monitoring**: Dependabot keeps dependencies up-to-date and alerts on vulnerabilities
 - **Security Audits**: Regular cargo-audit scans for known vulnerabilities in dependencies
 - **Secure Coding Practices**: Following Rust community guidelines for secure development
+- **Branch Protection**: Main branch is protected with required status checks and code reviews
 
 For security-related issues, please see our [Security Policy](SECURITY.md).
 
