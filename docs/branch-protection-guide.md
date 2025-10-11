@@ -132,6 +132,21 @@ In addition to branch protection, the repository implements:
    - Vulnerability reporting process
    - Documented in `SECURITY.md`
 
+## 🛡️ Repository Security
+
+This repository implements several security measures:
+
+- **Branch Protection**: Main branch requires status checks and code reviews
+- **Automated Security Scanning**: CodeQL and dependency scanning
+- **Security Audits**: Regular vulnerability scanning
+- **Secure Development Practices**: Following Rust security guidelines
+
+For detailed information about our security practices, see [SECURITY.md](SECURITY.md).
+
+## GitHub Rulesets
+
+GitHub Rulesets provide an additional layer of security and policy enforcement beyond traditional branch protection rules. For information on configuring rulesets for this repository, see the [Rulesets Guide](../.github/rulesets-guide.md).
+
 ## Best Practices
 
 1. **Keep Protection Rules Updated**

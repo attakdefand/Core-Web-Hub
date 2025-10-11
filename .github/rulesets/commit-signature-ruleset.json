@@ -1,0 +1,15 @@
+{
+  "name": "Require Signed Commits",
+  "target": "branch",
+  "pattern": "main",
+  "enforcement": "evaluate",
+  "rules": [
+    {
+      "type": "commit_signature",
+      "parameters": {
+        "required": true
+      }
+    }
+  ],
+  "bypass_actors": []
+}

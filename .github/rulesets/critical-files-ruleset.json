@@ -1,0 +1,27 @@
+{
+  "name": "Protect Critical Files",
+  "target": "branch",
+  "pattern": "main",
+  "enforcement": "evaluate",
+  "rules": [
+    {
+      "type": "file_path_restriction",
+      "parameters": {
+        "restricted_file_paths": [
+          "Cargo.lock",
+          "Cargo.toml",
+          ".github/workflows/*",
+          "configs/*",
+          "SECURITY.md",
+          ".github/dependabot.yml"
+        ]
+      }
+    }
+  ],
+  "bypass_actors": [
+    {
+      "actor_id": 123456,
+      "actor_type": "Team"
+    }
+  ]
+}
