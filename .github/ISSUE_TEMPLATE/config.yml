@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Core Web Documentation
+    url: https://github.com/your-org/core-web/wiki
+    about: Check our documentation for help with using Core Web
+  - name: Community Discord
+    url: https://discord.gg/coreweb
+    about: Join our Discord community for real-time discussion
+  - name: Security Issues
+    url: https://github.com/your-org/core-web/blob/main/SECURITY.md
+    about: Please follow our security policy for reporting vulnerabilities
