@@ -1,17 +1,23 @@
 <!-- core-web - Advanced Rust Web Platform -->
 <p align="center">
   <br>
-  <img src="docs/logo.png" alt="Core Web Logo" width="200"/>
+  <pre>
+  ██████╗ ██████╗ ██████╗ ███████╗    ██╗    ██╗███████╗██████╗ 
+ ██╔════╝██╔═══██╗██╔══██╗██╔════╝    ██║    ██║██╔════╝██╔══██╗
+ ██║     ██║   ██║██████╔╝█████╗      ██║ █╗ ██║█████╗  ██████╔╝
+ ██║     ██║   ██║██╔══██╗██╔══╝      ██║███╗██║██╔══╝  ██╔══██╗
+ ╚██████╗╚██████╔╝██║  ██║███████╗    ╚███╔███╔╝███████╗██████╔╝
+  ╚═════╝ ╚═════╝ ╚═╝  ╚═╝╚══════╝     ╚══╝╚══╝ ╚══════╝╚═════╝ 
+  </pre>
   <br>
   <h1 align="center">Core Web</h1>
   <p align="center">
     A production-ready, multi-protocol web platform built with Rust
     <br>
     <br>
-    <a href="https://github.com/your-org/core-web/actions"><img src="https://github.com/your-org/core-web/workflows/CI/badge.svg" alt="CI Status"></a>
     <a href="https://crates.io/crates/core-web"><img src="https://img.shields.io/crates/v/core-web.svg" alt="Crates.io"></a>
     <a href="https://docs.rs/core-web"><img src="https://docs.rs/core-web/badge.svg" alt="Documentation"></a>
-    <a href="https://github.com/your-org/core-web/blob/main/LICENSE"><img src="https://img.shields.io/crates/l/core-web.svg" alt="License"></a>
+    <a href="LICENSE"><img src="https://img.shields.io/crates/l/core-web.svg" alt="License"></a>
   </p>
 </p>
 
@@ -186,6 +192,8 @@ We welcome contributions! Please see our [Contributing Guide](CONTRIBUTING.md) f
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a pull request
 
+Please also read our [Code of Conduct](CODE_OF_CONDUCT.md) before contributing.
+
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
@@ -200,7 +208,32 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-For support, please [open an issue](https://github.com/your-org/core-web/issues) on GitHub.
+For support, please open an issue on GitHub.
+
+Project Maintainers:
+- Seng Keat
+- Jonathan Seng
+
+## 🚀 Scaling Up
+
+Core Web is designed with scalability in mind. The architecture supports horizontal scaling through:
+
+- **Microservices Pattern**: Independent services that can be scaled separately
+- **Load Balancing**: Distribute traffic across multiple instances
+- **Database Sharding**: Horizontal partitioning of data across multiple databases
+- **Caching Layers**: Redis clustering for distributed caching
+- **Containerization**: Docker support for easy deployment and scaling
+- **Kubernetes Ready**: Deployment manifests included for orchestration
+
+To scale the application:
+
+1. **Vertical Scaling**: Increase resources (CPU, RAM) for existing instances
+2. **Horizontal Scaling**: Add more instances behind a load balancer
+3. **Database Scaling**: Implement read replicas and sharding strategies
+4. **Caching**: Expand Redis cluster for better performance
+5. **Background Jobs**: Scale job workers independently based on workload
+
+For production deployments, consider using the provided Kubernetes manifests in the `k8s/` directory to orchestrate scaling automatically based on metrics and resource usage.
 
 ---
 
