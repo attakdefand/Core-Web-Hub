@@ -27,7 +27,7 @@ core-sdk-gen = { path = "../../crates/core-sdk-gen" }
 opentelemetry = { workspace = true }
 opentelemetry-otlp = { workspace = true }
 opentelemetry_sdk = { workspace = true }
-tracing-opentelemetry = "0.22"
+tracing-opentelemetry = "0.32"
 metrics = { workspace = true }
 metrics-exporter-prometheus = { workspace = true }
 h3 = "0.0.6"
