@@ -6,6 +6,10 @@ Thank you for your interest in contributing to Core Web! We welcome contribution
 
 Please note that this project is released with a [Contributor Code of Conduct](CODE_OF_CONDUCT.md). By participating in this project you agree to abide by its terms.
 
+## Security Contributions
+
+If you discover a security vulnerability, please follow our [Security Policy](SECURITY.md) rather than submitting a public issue. We take security seriously and appreciate responsible disclosure.
+
 ## How to Contribute
 
 ### Reporting Bugs
@@ -69,6 +73,14 @@ Run tests with:
 ```bash
 cargo test
 ```
+
+## Security Considerations
+
+When contributing code, please consider:
+- Avoiding unsafe code unless absolutely necessary
+- Properly validating and sanitizing inputs
+- Following secure coding practices
+- Updating dependencies responsibly
 
 ## Questions?
 

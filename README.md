@@ -174,6 +174,17 @@ cargo run -- health        # Run health checks
 cargo run -- logs          # View logs
 ```
 
+## 🛡️ Security
+
+Core Web takes security seriously. We implement several measures to ensure the safety and integrity of our codebase:
+
+- **Automated Security Scanning**: CodeQL analysis runs on every push and pull request
+- **Dependency Monitoring**: Dependabot keeps dependencies up-to-date and alerts on vulnerabilities
+- **Security Audits**: Regular cargo-audit scans for known vulnerabilities in dependencies
+- **Secure Coding Practices**: Following Rust community guidelines for secure development
+
+For security-related issues, please see our [Security Policy](SECURITY.md).
+
 ## 📈 Performance
 
 Core Web is optimized for high performance:
