@@ -15,6 +15,7 @@
     A production-ready, multi-protocol web platform built with Rust
     <br>
     <br>
+    <a href="https://github.com/your-org/core-web/actions"><img src="https://github.com/your-org/core-web/workflows/CI/badge.svg" alt="CI Status"></a>
     <a href="https://crates.io/crates/core-web"><img src="https://img.shields.io/crates/v/core-web.svg" alt="Crates.io"></a>
     <a href="https://docs.rs/core-web"><img src="https://docs.rs/core-web/badge.svg" alt="Documentation"></a>
     <a href="LICENSE"><img src="https://img.shields.io/crates/l/core-web.svg" alt="License"></a>
