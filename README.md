@@ -161,6 +161,7 @@ cargo test
 - [Crate Stack](docs/15-crate-stack.md)
 - [Framework Comparison](docs/framework-comparison.md) - How Core Web compares to Axum, Rocket, and other frameworks
 - [Framework Roadmap](FRAMEWORK-ROADMAP.MD) - Path to becoming a modular framework
+- [Framework Implementation Guide](docs/framework-implementation-guide.md) - Markup signs and focus areas for framework development
 
 ## 🛠️ CLI Tool
 
