@@ -9,7 +9,7 @@ serde = { workspace = true }
 serde_json = { workspace = true }
 tracing = { workspace = true }
 tokio = { workspace = true }
-linfa = "0.7"
+linfa = "0.8"
 linfa-linear = "0.7"
 linfa-trees = "0.7"
 linfa-clustering = "0.7"
