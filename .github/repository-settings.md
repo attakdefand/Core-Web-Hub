@@ -54,6 +54,18 @@ This document provides a comprehensive guide to configuring your GitHub reposito
 ### Default Branch
 - Set to `main`
 
+### Branch Structure
+The repository follows a GitFlow-like branching strategy with the following branches:
+
+1. **main** - Production-ready code (protected)
+2. **develop** - Integration branch for ongoing development (protected)
+3. **staging** - Pre-production testing environment (protected)
+4. **feature/\*** - Feature development branches
+5. **release/vX.X.X** - Release preparation branches
+6. **hotfix/\*** - Emergency production fixes
+
+See [branching-strategy.md](../docs/branching-strategy.md) for detailed workflow.
+
 ### Branch Protection Rules
 See separate branch-protection-rules.md file
 
