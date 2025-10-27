@@ -58,7 +58,7 @@ jobs:
           echo "Audit report generated"
           
       - name: Upload audit report
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v5
         with:
           name: security-audit-report
           path: audit-report.json
