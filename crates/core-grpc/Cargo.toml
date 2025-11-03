@@ -4,7 +4,7 @@ version = "0.1.0"
 edition.workspace = true
 
 [dependencies]
-tonic = "0.8"
+tonic = "0.9"
 
 [build-dependencies]
 tonic-build = "0.8"
